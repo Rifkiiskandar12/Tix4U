@@ -1,0 +1,6 @@
+{
+  "name": "CampusTix",
+  "description": "Platform pembelian tiket online terpadu untuk kegiatan kampus seperti konser dan seminar dengan fitur pemilihan kursi, riwayat pemesanan, dan tiket digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
